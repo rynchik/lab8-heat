@@ -1,0 +1,125 @@
+{
+  "N": 800,
+  "steps": 300000,
+  "end": 6.0,
+  "eps": 0.03162277660168379,
+  "repeats": 3,
+  "warmup_steps": 500,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "mpi": "Intel(R) MPI Library 2021.18.1 for Windows* OS",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "logical_cpus": 12,
+  "thread_limits": 1,
+  "mpi_pin": false,
+  "rows": [
+    {
+      "method": "serial",
+      "processes": 1,
+      "samples_s": [
+        5.587449500000048,
+        5.592631600000004,
+        5.6196652999999515
+      ],
+      "mean_s": 5.599915466666668,
+      "std_s": 0.01729900221462921,
+      "max_absolute_error": 0.0
+    },
+    {
+      "method": "collective",
+      "processes": 2,
+      "samples_s": [
+        7.135933700000123,
+        7.963978300000008,
+        8.564097199999878
+      ],
+      "mean_s": 7.88800306666667,
+      "std_s": 0.7171066327561954,
+      "max_absolute_error": 0.0
+    },
+    {
+      "method": "collective",
+      "processes": 4,
+      "samples_s": [
+        10.205211400000053,
+        11.224623399999928,
+        10.606874400000152
+      ],
+      "mean_s": 10.678903066666711,
+      "std_s": 0.5135088149703546,
+      "max_absolute_error": 0.0
+    },
+    {
+      "method": "collective",
+      "processes": 8,
+      "samples_s": [
+        14.658919100000048,
+        13.914730100000043,
+        12.905268699999851
+      ],
+      "mean_s": 13.826305966666647,
+      "std_s": 0.8801627985049324,
+      "max_absolute_error": 0.0
+    },
+    {
+      "method": "collective",
+      "processes": 16,
+      "samples_s": [
+        44.31255329999999,
+        45.27757479999991,
+        45.201295399999935
+      ],
+      "mean_s": 44.930474499999946,
+      "std_s": 0.5364928646059773,
+      "max_absolute_error": 0.0
+    },
+    {
+      "method": "neighbours",
+      "processes": 2,
+      "samples_s": [
+        6.361253099999885,
+        5.949672599999985,
+        6.2575985999999375
+      ],
+      "mean_s": 6.189508099999936,
+      "std_s": 0.21407210032540339,
+      "max_absolute_error": 0.0
+    },
+    {
+      "method": "neighbours",
+      "processes": 4,
+      "samples_s": [
+        7.611953699999958,
+        7.550737499999968,
+        7.672733699999981
+      ],
+      "mean_s": 7.611808299999969,
+      "std_s": 0.060998229970063475,
+      "max_absolute_error": 0.0
+    },
+    {
+      "method": "neighbours",
+      "processes": 8,
+      "samples_s": [
+        7.403086499999972,
+        7.801539000000048,
+        7.370379800000137
+      ],
+      "mean_s": 7.525001766666719,
+      "std_s": 0.2400459604345776,
+      "max_absolute_error": 0.0
+    },
+    {
+      "method": "neighbours",
+      "processes": 16,
+      "samples_s": [
+        18.640936900000042,
+        17.725247599999875,
+        16.634494800000084
+      ],
+      "mean_s": 17.6668931,
+      "std_s": 1.0044931114326954,
+      "max_absolute_error": 0.0
+    }
+  ]
+}
